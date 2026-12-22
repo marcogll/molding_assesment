@@ -1,5 +1,8 @@
 # CAROL - Comprehensive Assessment & Reporting for Operational Learning 🛠️
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 CAROL (Comprehensive Assessment & Reporting for Operational Learning) es una plataforma avanzada de evaluación técnica diseñada específicamente para la industria del moldeo por inyección. Permite a las empresas diagnosticar con precisión el nivel de competencia de su personal operativo e ingeniería a través de assessments técnicos divididos por sectores de conocimiento.
 
 ## 🎯 ¿Qué significa CAROL?
